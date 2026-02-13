@@ -1,0 +1,12 @@
+/* src/index.css */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f0f0f;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
